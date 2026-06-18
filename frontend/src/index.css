@@ -1,0 +1,280 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #eef2ff;
+    color: #0f172a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(59, 130, 246, 0.18), transparent 28%),
+      radial-gradient(circle at bottom right, rgba(168, 85, 247, 0.12), transparent 28%),
+      linear-gradient(180deg, #eef2ff 0%, #f8fafc 45%, #ffffff 100%);
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto max-w-[1200px] px-4 py-10;
+  }
+
+  .page-header {
+    @apply mb-10 grid gap-8 md:grid-cols-[1fr_auto] md:items-end;
+  }
+
+  .eyebrow {
+    @apply text-sm font-semibold uppercase tracking-[0.3em] text-brand;
+  }
+
+  .lead {
+    @apply max-w-2xl text-slate-600 leading-7;
+  }
+
+  .hero-icon {
+    @apply grid h-20 w-20 place-items-center rounded-[32px] text-sky-600;
+    background-color: #e0f2fe;
+  }
+
+  .glass-card {
+    @apply rounded-[32px] border border-white/70 bg-white/80 shadow-soft backdrop-blur-xl;
+  }
+
+  .section-heading {
+    @apply flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .tag-pill {
+    @apply inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-sm text-slate-700;
+  }
+
+  .panel {
+    @apply rounded-[32px] border border-slate-200 bg-white/95 p-6 shadow-soft;
+  }
+
+  .upload-panel {
+    @apply grid gap-6;
+  }
+
+  .upload-box {
+    @apply rounded-[30px] border-2 border-dashed border-slate-300 bg-slate-50 p-8 transition duration-200 ease-linear;
+  }
+
+  .upload-box.drag-active {
+    @apply border-slate-700 bg-slate-100;
+  }
+
+  .upload-content {
+    @apply flex flex-col gap-4 sm:flex-row sm:items-center;
+  }
+
+  .upload-icon {
+    @apply grid h-14 w-14 place-items-center rounded-[22px] bg-sky-100 text-sky-600;
+  }
+
+  .upload-title {
+    @apply text-lg font-semibold text-slate-900;
+  }
+
+  .upload-text {
+    @apply text-sm text-slate-500;
+  }
+
+  .text-button {
+    @apply inline-flex items-center rounded-full text-sm font-semibold text-brand transition hover:text-slate-900;
+  }
+
+  .file-summary {
+    @apply mt-6 flex flex-col gap-4 rounded-3xl bg-slate-100 p-5 sm:flex-row sm:items-center sm:justify-between;
+  }
+
+  .file-label {
+    @apply text-xs uppercase tracking-[0.22em] text-slate-500;
+  }
+
+  .file-name {
+    @apply mt-1 text-sm font-semibold text-slate-900;
+  }
+
+  .file-icon {
+    @apply text-sky-600;
+  }
+
+  .primary-button,
+  .secondary-button {
+    @apply inline-flex items-center justify-center rounded-3xl px-6 py-3 text-sm font-semibold transition duration-200;
+  }
+
+  .primary-button {
+    @apply bg-gradient-to-r from-brand to-sky-600 text-white shadow-lg hover:-translate-y-0.5 hover:shadow-xl;
+  }
+
+  .secondary-button {
+    @apply bg-slate-100 text-slate-700 hover:bg-slate-200;
+  }
+
+  .alert {
+    @apply rounded-3xl p-4 text-sm font-semibold;
+  }
+
+  .alert-error {
+    @apply bg-rose-100 text-rose-700;
+  }
+
+  .alert-success {
+    @apply bg-emerald-100 text-emerald-800;
+  }
+
+  .resume-panel {
+    @apply mt-8;
+  }
+
+  .resume-box {
+    @apply min-h-[200px] overflow-auto rounded-[28px] border border-slate-200 bg-slate-50 p-5 text-slate-700;
+  }
+
+  .loader-block,
+  .empty-state,
+  .empty-message {
+    @apply text-slate-500;
+  }
+
+  .analysis-panel {
+    @apply mt-8;
+  }
+
+  .ats-score-card {
+    @apply grid gap-4 rounded-[28px] bg-slate-50 p-6 text-center;
+  }
+
+  .score-header {
+    @apply flex items-center justify-center gap-2 text-sm font-semibold text-brand;
+  }
+
+  .score-badge {
+    @apply rounded-[24px] px-5 py-4 text-3xl font-bold text-white;
+  }
+
+  .score-green {
+    @apply bg-gradient-to-r from-emerald-500 to-lime-500;
+  }
+
+  .score-orange {
+    @apply bg-gradient-to-r from-orange-500 to-amber-400;
+  }
+
+  .score-red {
+    @apply bg-gradient-to-r from-rose-500 to-red-500;
+  }
+
+  .cards-grid {
+    @apply grid gap-6 md:grid-cols-2;
+  }
+
+  .analysis-card {
+    @apply rounded-[28px] border border-slate-200 bg-white p-6 shadow-sm;
+  }
+
+  .analysis-card.wide-card {
+    grid-column: span 2;
+  }
+
+  .card-header {
+    @apply mb-4 flex items-center gap-3;
+  }
+
+  .card-header h3 {
+    @apply text-lg font-semibold;
+  }
+
+  .card-content {
+    @apply text-slate-700;
+  }
+
+  .card-content ul {
+    @apply list-disc pl-5;
+  }
+
+  .card-content li {
+    @apply mb-3 leading-7;
+  }
+
+  .skill-tags {
+    @apply flex flex-wrap gap-2;
+  }
+
+  .skill-pill {
+    @apply rounded-full bg-slate-100 px-3 py-1 text-sm text-slate-700;
+  }
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 10px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: rgba(148, 163, 184, 0.12);
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: rgba(124, 58, 237, 0.35);
+  border-radius: 9999px;
+}
+
+.skill-pill {
+  background: #eef2ff;
+  border-radius: 999px;
+  padding: 10px 14px;
+  color: #1d4ed8;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 900px) {
+  .page-header,
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ats-score-card,
+  .card-content,
+  .analysis-card.wide-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-shell {
+    padding: 24px 16px 48px;
+  }
+
+  .panel {
+    padding: 22px;
+  }
+
+  .upload-box {
+    padding: 24px;
+  }
+
+  .file-summary {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .panel-heading {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
