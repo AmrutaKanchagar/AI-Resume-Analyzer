@@ -1,159 +1,286 @@
 # 🚀 AI Resume Analyzer
 
-A **full-stack AI-powered SaaS platform** that analyzes resumes, provides ATS scoring, recommends jobs, identifies skill gaps, and generates interview questions using **Google Gemini AI**.
+<p align="center">
+
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![FastAPI](https://img.shields.io/badge/FastAPI-Python-green?logo=fastapi)
+![Gemini](https://img.shields.io/badge/Google-Gemini_AI-orange?logo=google)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38BDF8?logo=tailwindcss)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+</p>
+
+An **AI-powered Resume Analyzer** built using **React, FastAPI, and Google Gemini AI**. It analyzes resumes, calculates ATS scores, recommends job roles, identifies skill gaps, ranks resumes, and generates personalized interview questions.
 
 ---
 
-## 📌 Overview
+# 📌 Overview
 
-AI Resume Analyzer helps job seekers:
+AI Resume Analyzer helps job seekers by:
 
-* Understand how ATS systems evaluate their resume
-* Get AI-based job recommendations
-* Identify skill gaps and improvement areas
-* Prepare for interviews with personalized questions
+- 📄 Uploading PDF/DOCX resumes
+- 📊 Calculating ATS Resume Score
+- 🧠 Extracting skills using AI
+- 💼 Recommending suitable job roles
+- 📈 Identifying skill gaps
+- 🏆 Ranking multiple resumes
+- 🎤 Generating interview questions
 
-It combines **FastAPI backend + React frontend + Gemini AI intelligence** into a modern SaaS-style dashboard.
-
----
-
-## ✨ Features
-
-### 📄 Resume Upload & Parsing
-
-* Drag & drop PDF/DOCX upload
-* Real-time upload progress
-* Automatic text extraction
+The application combines a **React frontend**, **FastAPI backend**, and **Google Gemini AI** to provide an intelligent career assistance platform.
 
 ---
 
-### 📊 ATS Resume Analysis
+# 📷 Project Screenshots
 
-* ATS Score (0–100)
-* Skills extraction (technical, tools, soft skills)
-* Strengths & weaknesses detection
-* Improvement suggestions
+## 🏠 Home Page
 
----
+The landing page allows users to upload their resume and access AI-powered career tools.
 
-### 💼 AI Job Recommendations
-
-* 5–7 relevant job roles
-* Match score for each role
-* Skill gap analysis
-* Personalized career suggestions
+<p align="center">
+  <img src="screenshots/home.png" width="95%">
+</p>
 
 ---
 
-### 🏆 Resume Ranking System
+## 📄 Resume Upload
 
-* Compare multiple resumes
-* AI-based ranking scores
-* Best candidate identification
+Upload a PDF or DOCX resume, extract its content, and begin AI analysis.
 
----
-
-### 🎤 Interview Preparation
-
-* Technical questions
-* Behavioral questions
-* Project-based questions
-* Difficulty level classification
+<p align="center">
+  <img src="screenshots/upload-section.png" width="95%">
+</p>
 
 ---
 
-## 🧠 AI Engine
+## 💼 AI Job Recommendations
 
-Powered by:
+Receive personalized job recommendations with AI-generated match scores and improvement suggestions.
 
-* Google Gemini 2.5 Flash
-* Structured JSON-based analysis
-* Prompt-engineered career intelligence system
-
----
-
-## 🛠️ Tech Stack
-
-### Frontend
-
-* React (Vite)
-* Tailwind CSS
-* Framer Motion
-* Axios
-
-### Backend
-
-* FastAPI
-* Uvicorn
-* Pydantic
-* Python
-
-### AI / ML
-
-* Google Generative AI (Gemini)
-* NLP-based resume analysis
-
-### File Processing
-
-* pdfminer.six
-* python-docx
+<p align="center">
+  <img src="screenshots/job-recommendations.png" width="95%">
+</p>
 
 ---
 
-## 🏗️ Project Structure
+## 📈 More Job Matches
 
-```
-AI-Resume-Analyzer/
+Explore additional job opportunities ranked by compatibility with your resume.
+
+<p align="center">
+  <img src="screenshots/more-job-recommendations.png" width="95%">
+</p>
+
+---
+
+## 🏆 Resume Ranking
+
+Compare multiple resumes for a selected job role and identify the strongest candidate.
+
+<p align="center">
+  <img src="screenshots/resume-ranking.png" width="95%">
+</p>
+
+---
+
+## 🎤 AI Interview Question Generator
+
+Generate personalized technical, behavioral, and project-based interview questions based on your resume and target role.
+
+<p align="center">
+  <img src="screenshots/interview-questions.png" width="95%">
+</p>
+
+---
+---
+
+# ✨ Features
+
+## 📄 Resume Upload & Parsing
+
+- Drag & Drop Resume Upload
+- PDF & DOCX Support
+- Automatic Resume Text Extraction
+- Real-time Upload Progress
+
+---
+
+## 📊 ATS Resume Analysis
+
+- ATS Score (0–100)
+- Resume Summary
+- Technical Skills Extraction
+- Soft Skills Detection
+- Strength Analysis
+- Weakness Detection
+- Resume Improvement Suggestions
+
+---
+
+## 💼 AI Job Recommendations
+
+- AI-generated Job Roles
+- Match Score
+- Skill Gap Analysis
+- Career Suggestions
+- Learning Recommendations
+
+---
+
+## 🏆 Resume Ranking
+
+- Compare Multiple Resumes
+- Candidate Ranking
+- Best Candidate Selection
+- AI-Based Evaluation
+
+---
+
+## 🎤 Interview Preparation
+
+- Technical Questions
+- Behavioral Questions
+- Project-Based Questions
+- Difficulty Level Prediction
+
+---
+
+# 🤖 AI Features
+
+Powered by **Google Gemini 2.5 Flash**
+
+The application uses Prompt Engineering to generate structured JSON responses for:
+
+- ATS Score
+- Resume Summary
+- Skills Extraction
+- Strengths
+- Weaknesses
+- Improvement Suggestions
+- Job Recommendations
+- Resume Ranking
+- Interview Questions
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+
+- React (Vite)
+- Tailwind CSS
+- Axios
+- Framer Motion
+
+## Backend
+
+- FastAPI
+- Python
+- Uvicorn
+- Pydantic
+
+## AI
+
+- Google Gemini AI
+- Prompt Engineering
+- JSON Structured Responses
+
+## Resume Processing
+
+- pdfminer.six
+- python-docx
+
+---
+
+# 🏗 Project Structure
+
+```text
+AI-Resume-Analyzer
 │
-├── backend/
+├── backend
 │   ├── app.py
-│   ├── resume_parser.py
 │   ├── gemini_analyzer.py
+│   ├── resume_parser.py
+│   ├── uploads/
 │   ├── requirements.txt
-│   └── uploads/
+│   └── .env
 │
-├── frontend/
-│   ├── src/
-│   ├── components/
-│   ├── pages/
-│   └── App.jsx
+├── frontend
+│   ├── src
+│   │   ├── components
+│   │   ├── pages
+│   │   ├── services
+│   │   └── App.jsx
+│   │
+│   ├── package.json
+│   └── vite.config.js
+│
+├── screenshots
+│   ├── home.png
+│   ├── upload.png
+│   ├── ats-analysis.png
+│   ├── jobs.png
+│   ├── ranking.png
+│   ├── interview.png
+│   └── dashboard.png
 │
 └── README.md
 ```
 
 ---
 
-## 🚀 Getting Started
+# ⚙️ Installation
 
-### 1. Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/AmrutaKanchagar/AI-Resume-Analyzer.git
+
 cd AI-Resume-Analyzer
 ```
 
 ---
 
-### 2. Backend Setup
+## Backend Setup
 
 ```bash
 cd backend
+
+python -m venv venv
+```
+
+### Activate
+
+Windows
+
+```bash
+venv\Scripts\activate
+```
+
+Linux / GitHub Codespaces
+
+```bash
+source venv/bin/activate
+```
+
+Install dependencies
+
+```bash
 pip install -r requirements.txt
 ```
 
-### Run backend:
+Run Backend
 
 ```bash
 python -m uvicorn app:app --reload --port 8001
 ```
 
-API will run at:
+Backend
 
 ```
 http://localhost:8001
 ```
 
-Swagger Docs:
+Swagger
 
 ```
 http://localhost:8001/docs
@@ -161,15 +288,17 @@ http://localhost:8001/docs
 
 ---
 
-### 3. Frontend Setup
+## Frontend Setup
 
 ```bash
 cd frontend
+
 npm install
+
 npm run dev
 ```
 
-Frontend runs at:
+Frontend
 
 ```
 http://localhost:5173
@@ -177,86 +306,128 @@ http://localhost:5173
 
 ---
 
-## 🔑 Environment Variables
+# 🔑 Environment Variables
 
-Create `.env` file in backend:
+Create a `.env` file inside the **backend** folder.
 
 ```env
-GEMINI_API_KEY=AQ.Ab8RN6Igf4DuOikhwFbTJ93fk8T4vkZVxYvyAqcUgJrphkWgOQ
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY
 DEMO_MODE=true
 ```
 
----
-
-## 🔄 API Endpoints
-
-| Method | Endpoint                        | Description         |
-| ------ | ------------------------------- | ------------------- |
-| GET    | `/`                             | Health check        |
-| POST   | `/upload-resume`                | Upload resume       |
-| POST   | `/analyze-resume`               | ATS analysis        |
-| POST   | `/recommend-jobs`               | Job recommendations |
-| POST   | `/rank-resumes`                 | Resume ranking      |
-| POST   | `/generate-interview-questions` | Interview prep      |
+> **Do not commit your real API key to GitHub.**
 
 ---
 
-## 📊 Architecture
+# 🔄 API Endpoints
 
+| Method | Endpoint | Description |
+|----------|------------------------------|-----------------------|
+| GET | `/` | Health Check |
+| POST | `/upload-resume` | Upload Resume |
+| POST | `/analyze-resume` | ATS Analysis |
+| POST | `/recommend-jobs` | Job Recommendations |
+| POST | `/rank-resumes` | Resume Ranking |
+| POST | `/generate-interview-questions` | Interview Questions |
+
+---
+
+# 📊 Architecture
+
+```text
+                 User
+                   │
+                   ▼
+         React + Tailwind Frontend
+                   │
+                Axios API
+                   │
+                   ▼
+            FastAPI Backend
+                   │
+      Resume Parser (PDF/DOCX)
+                   │
+          Resume Text Extraction
+                   │
+                   ▼
+        Google Gemini AI Engine
+                   │
+        Structured JSON Response
+                   │
+                   ▼
+          Interactive Dashboard
+     ├── ATS Score
+     ├── Skills
+     ├── Strengths
+     ├── Weaknesses
+     ├── Job Recommendations
+     ├── Resume Ranking
+     └── Interview Questions
 ```
-Frontend (React)
-      ↓ Axios
-Backend (FastAPI)
-      ↓
-Gemini AI (Google)
-      ↓
-Structured JSON Response
-```
 
 ---
 
-## 🎯 Key Highlights
+# 💡 Skills Demonstrated
 
-* ⚡ Real-time resume analysis
-* 🧠 AI-powered career intelligence
-* 📈 ATS optimization scoring system
-* 💼 Job role prediction engine
-* 🏆 Candidate ranking system
-* 🎤 Interview question generator
-* 🎨 Modern SaaS UI with animations
-
----
-
-## 🚀 Future Improvements
-
-* Authentication system (Login/Signup)
-* Save resume history
-* Export reports as PDF
-* LinkedIn job integration
-* Resume builder feature
-* Multi-user dashboard
+- Full Stack Development
+- REST API Development
+- FastAPI
+- React
+- Tailwind CSS
+- Prompt Engineering
+- AI Integration
+- Resume Parsing
+- JSON Processing
+- API Integration
+- Frontend Development
+- Backend Development
 
 ---
 
-## 👨‍💻 Author
+# 🚀 Future Enhancements
+
+- User Authentication
+- Resume History
+- Resume Builder
+- LinkedIn Integration
+- Export Reports as PDF
+- Admin Dashboard
+- User Profiles
+- Cloud Storage
+- Multi-language Support
+
+---
+
+# 👩‍💻 Author
 
 **Amruta Kanchagar**
 
----
+Computer Science Engineering Student
 
-## ⭐ Show Your Support
+Full Stack Developer | AI Enthusiast
 
-If you like this project:
-
-* ⭐ Star the repository
-* 🍴 Fork it
-* 🚀 Share it with others
+GitHub: https://github.com/AmrutaKanchagar
 
 ---
 
-## 📌 Summary
+# ⭐ Support
 
-AI Resume Analyzer is a **production-style AI SaaS project** that simulates real-world ATS systems, recruiter workflows, and career intelligence platforms using modern full-stack technologies.
+If you found this project useful,
 
+⭐ Star this repository
 
+🍴 Fork this repository
 
+🚀 Share it with others
+
+---
+
+# 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+# 📌 Summary
+
+**AI Resume Analyzer** is a production-style AI SaaS application that simulates modern Applicant Tracking Systems (ATS) and recruiter workflows using **React**, **FastAPI**, and **Google Gemini AI**. It provides intelligent resume analysis, ATS scoring, job recommendations, resume ranking, and interview preparation through an intuitive, modern dashboard.
